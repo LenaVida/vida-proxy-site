@@ -1,1 +1,3 @@
-User-agent: *\nAllow: /\nSitemap: https://lenavida.github.io/vida-proxy-site/sitemap.xml\n
+User-agent: *
+Allow: /
+Sitemap: https://lenavida.github.io/vida-proxy-site/sitemap.xml
